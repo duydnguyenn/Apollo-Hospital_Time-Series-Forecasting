@@ -55,7 +55,7 @@ To solve this, hospital management collaborated with the Indian Institute of Man
 
 ---
 
-## Conclusion
+## Key Findings
 
 **ARIMA is the recommended model** for operational deployment at Apollo Hospital.
 
@@ -67,7 +67,7 @@ For production use, the ARIMA model should be re-trained periodically as new dem
 
 ---
 
-## Project Structure
+## Repository Structure
 
 ```
 Apollo-Hospital_Time-Series-Forecasting/
